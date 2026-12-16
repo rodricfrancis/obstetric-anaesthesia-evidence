@@ -1,0 +1,35 @@
+name: Literature discovery
+on:
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: evidence-discovery
+  cancel-in-progress: false
+jobs:
+  retrieve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Commit discovery results
+        run: |
+          git config user.name "obstetric-evidence-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python scripts/retrieve.py
+            git add evidence.json
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "Update literature discovery feed"
+            if git push origin HEAD:main; then exit 0; fi
+            echo "Push failed; retrying against latest main"
+            sleep 5
+          done
+          exit 1
