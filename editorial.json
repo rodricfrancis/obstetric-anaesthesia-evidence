@@ -6,13 +6,14 @@
       "date": "2026-11-18",
       "journal": "Journal of Anesthesia, Analgesia and Critical Care",
       "category": "Haemodynamics",
-      "title": "Adding leg wrapping to prophylactic norepinephrine during elective caesarean delivery",
+      "title": "The efficacy of adding leg wrapping to prophylactic norepinephrine infusion in reducing the incidence of post-spinal hypotension in elective cesarean section: a prospective double-blinded randomized clinical trial",
       "summary": "Single-centre Egyptian RCT (n=168): hypotension occurred in 7/84 versus 18/84 (8.3% versus 21.4%; RR 0.39, 95% CI 0.17–0.88). No significant differences in secondary maternal or neonatal outcomes.",
       "critique": "Full-text appraisal. Randomisation and blinded outcome assessment strengthen inference, but participants could feel bandage tightness. Selected term elective ASA II population, few events and a single vasopressor regimen limit generalisability. Not powered to establish neonatal benefit or safety equivalence. Consider as a research or local evaluation question rather than a change to standard care.",
       "doi": "10.1186/s44158-026-00467-8",
-      "url": "https://doi.org/10.1186/s44158-026-00467-8",
-      "status": "AI-appraised · full text · clinician review pending",
-      "review_state": "ai-appraised"
+      "url": "https://link.springer.com/article/10.1186/s44158-026-00467-8",
+      "status": "AI-appraised · full text · clinician review pending · source verified 2026-12-16",
+      "review_state": "ai-appraised",
+      "pmid": "43053169"
     },
     {
       "id": "10.1155/ogi/7517075",
@@ -20,12 +21,12 @@
       "date": "2026-06-09",
       "journal": "Obstetrics and Gynecology International",
       "category": "Simulation",
-      "title": "Simulation-based teaching for obstetric emergencies: systematic review and meta-analysis",
+      "title": "Effectiveness of Simulation-Based Teaching Methods in Learning Obstetric Emergencies Among Healthcare Students: A Systematic Review and Meta-Analysis",
       "summary": "Nine RCTs eligible; seven pooled (333 students). Post-test knowledge improved with simulation (SMD 0.84, 95% CI 0.36–1.32); prediction interval −0.36 to 2.05.",
       "critique": "Abstract-based appraisal. Four databases and RoB 2 assessment are strengths. English-only inclusion, high heterogeneity (I² 75.1%), small pooled sample and prediction interval crossing zero limit transferability. Student knowledge is not evidence of sustained clinical performance or patient benefit. Evaluate retention and team performance locally.",
       "doi": "10.1155/ogi/7517075",
       "url": "https://doi.org/10.1155/ogi/7517075",
-      "status": "AI-appraised · abstract only · clinician review pending",
+      "status": "AI-appraised · abstract only · clinician review pending · source verified 2026-12-16",
       "review_state": "ai-appraised"
     },
     {
@@ -34,12 +35,12 @@
       "date": "2026-02-08",
       "journal": "British Journal of Anaesthesia",
       "category": "Simulation",
-      "title": "Foundations, evidence, and applications of translational simulation in obstetric anaesthesia",
+      "title": "Foundations, evidence, and applications of translational simulation in obstetric anaesthesia: a narrative review",
       "summary": "Narrative review discusses using simulation to test maternity systems, identify safety threats and redesign pathways, including postpartum haemorrhage response.",
       "critique": "Abstract-based appraisal. Particularly relevant to faculty and in-situ simulation leads. Narrative selection may introduce bias; examples do not establish causal effects on patient outcomes. Consider an action register for identified hazards, named owners and repeat testing; assess whether changes improve real clinical processes.",
       "doi": "10.1016/j.bja.2026.01.007",
       "url": "https://doi.org/10.1016/j.bja.2026.01.007",
-      "status": "AI-appraised · abstract only · clinician review pending",
+      "status": "AI-appraised · abstract only · clinician review pending · source verified 2026-12-16",
       "review_state": "ai-appraised"
     }
   ]
