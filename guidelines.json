@@ -1,0 +1,65 @@
+{
+  "checked": "2026-12-16",
+  "updates": [
+    {
+      "organisation": "OAA",
+      "date": "2026-04-20",
+      "type": "Consensus guidance",
+      "title": "Sterile gowns for single-shot spinal anaesthesia",
+      "change": "Routine sterile gowns are not mandatory for uncomplicated adult single-shot spinal procedures; other aseptic precautions remain important.",
+      "implication": "Review local spinal asepsis policies with IPC and anaesthetic governance; absence of evidence of benefit is not proof of equivalence.",
+      "url": "https://www.oaa-anaes.ac.uk/news/latest-news-and-opinion/post/50-new-guidance-on-sterile-gown-use-during-spinal-anaesthesia-published",
+      "verified": "2026-12-16"
+    },
+    {
+      "organisation": "RCoA",
+      "date": "2026",
+      "type": "Revision in development",
+      "title": "Obstetric GPAS revision",
+      "change": "Autumn 2026 bulletin announces a complete revision, with consultation planned by year end.",
+      "implication": "Do not treat the planned revision as published guidance; continue to use current GPAS.",
+      "url": "https://rcoa.ac.uk/bulletin/autumn-2026/strengthening-maternity-care-through-obstetric-anaesthesia",
+      "verified": "2026-12-16"
+    },
+    {
+      "organisation": "MBRRACE-UK",
+      "date": "2026-09-10",
+      "type": "Safety report",
+      "title": "Saving Lives, Improving Mothers’ Care 2026",
+      "change": "Annual confidential enquiry report covering 2022–24 maternal deaths and morbidity.",
+      "implication": "Review report recommendations for local governance and simulation priorities; this is not a formal clinical guideline.",
+      "url": "https://www.npeu.ox.ac.uk/mbrrace-uk/reports/maternal-reports/maternal-report-2022-2024",
+      "verified": "2026-12-16"
+    },
+    {
+      "organisation": "NICE",
+      "date": "2026-03-25",
+      "type": "Guideline update",
+      "title": "Fetal monitoring in labour (NG229)",
+      "change": "Official page records an update on 25 March 2026; specific changes have not yet been appraised.",
+      "implication": "Review updated recommendations with maternity colleagues; no anaesthetic practice change inferred from the date alone.",
+      "url": "https://www.nice.org.uk/guidance/NG229",
+      "verified": "2026-12-16"
+    },
+    {
+      "organisation": "RCOG",
+      "date": "2026-09-03",
+      "type": "Interim position statement",
+      "title": "VTE prevention in pregnancy and puerperium (37a)",
+      "change": "Interim amendments cover VTE risk assessment, weight-based LMWH dosing and prophylaxis for BMI ≥50 throughout pregnancy and six weeks postpartum; full revision expected spring 2027.",
+      "implication": "Review thromboprophylaxis pathways and implications for neuraxial timing with local teams.",
+      "url": "https://www.rcog.org.uk/news/rcog-aligns-guidance-on-reducing-the-risk-of-venous-thromboembolism-during-pregnancy-with-the-maternity-care-bundle/",
+      "verified": "2026-12-16"
+    },
+    {
+      "organisation": "SOAP",
+      "date": "2024-11-06",
+      "type": "Consensus statement",
+      "title": "Pain management for pregnant patients with opioid use disorder",
+      "change": "Multisociety consensus statement listed on SOAP's public guidance page; newer public statements not established by this check.",
+      "implication": "Review multidisciplinary peripartum pain pathways; detailed recommendation appraisal pending.",
+      "url": "https://doi.org/10.1213/ANE.0000000000007237",
+      "verified": "2026-12-16"
+    }
+  ]
+}
