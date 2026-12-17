@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T13:50:30+00:00",
+  "updated": "2026-12-17T06:01:40+00:00",
   "articles": [
     {
       "collection": "Clinical",
@@ -213723,6 +213723,205 @@
       "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
       "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
       "url": "https://doi.org/10.1542/peds.2025-073622"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1002/cnm.70252",
+      "doi": "10.1002/cnm.70252",
+      "pmid": "43199369",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "title": "Numerical Simulation of the Effect of Intervertebral Disc Herniation on Dynamic Spinal Cord Strain at the Sniffing Position.",
+      "date": "2026-12",
+      "journal": "International journal for numerical methods in biomedical engineering",
+      "category": "Simulation",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1002/cnm.70252"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1001/jamanetworkopen.2026.49469",
+      "doi": "10.1001/jamanetworkopen.2026.49469",
+      "pmid": "43197443",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "title": "Modifiable Risk Factors of Recurrent Placental Abruption.",
+      "date": "2026-12-01",
+      "journal": "JAMA network open",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2026.49469"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.7759/cureus.119698",
+      "doi": "10.7759/cureus.119698",
+      "pmid": "43196130",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "title": "Pregnancy Outcomes in Women With High Booking Body Mass Index in a Multi-ethnic Maternity Population: A Single-Centre Retrospective Study.",
+      "date": "2026-11-15",
+      "journal": "Cureus",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.7759/cureus.119698"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1136/bmjph-2026-004945",
+      "doi": "10.1136/bmjph-2026-004945",
+      "pmid": "43195766",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "title": "Application of item response theory to revolutionise analysis of clinical competence of health workers: a cross-sectional vignette-based EmONC competence test of Burundian delivery care professionals.",
+      "date": "2026-11-30",
+      "journal": "BMJ public health",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1136/bmjph-2026-004945"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.3389/fmed.2026.2021236",
+      "doi": "10.3389/fmed.2026.2021236",
+      "pmid": "43195317",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "source": "PubMed",
+      "title": "Neonatal birth trauma after failed operative vaginal delivery followed by caesarean birth: a narrative review.",
+      "date": "2026-12-01",
+      "journal": "Frontiers in medicine",
+      "category": "Caesarean anaesthesia",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.3389/fmed.2026.2021236"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1017/ash.2026.10948",
+      "doi": "10.1017/ash.2026.10948",
+      "pmid": "43195231",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "title": "Reducing overtreatment of Clostridioides difficile colonization through a multimodal stewardship strategy and framing nudge: a quasi-experimental study.",
+      "date": "2026-12-02",
+      "journal": "Antimicrobial stewardship & healthcare epidemiology : ASHE",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1017/ash.2026.10948"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1177/17579759251378429",
+      "doi": "10.1177/17579759251378429",
+      "pmid": "41137436",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "title": "Qualitative exploration of the efficacy of documentary film in promoting maternal health in Sierra Leone.",
+      "date": "2025-10-24",
+      "journal": "Global health promotion",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1177/17579759251378429"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1136/bmjpo-2025-004236",
+      "doi": "10.1136/bmjpo-2025-004236",
+      "pmid": "43199079",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "title": "Umbilical cord care practices for the prevention of neonatal infection and deaths: a cross-sectional analysis of data from household surveys in 98 countries.",
+      "date": "2026-12-16",
+      "journal": "BMJ paediatrics open",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1136/bmjpo-2025-004236"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1371/journal.pgph.0006415",
+      "doi": "10.1371/journal.pgph.0006415",
+      "pmid": "43197767",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "title": "Evaluation of a brief tobacco counseling training intervention for healthcare providers in prenatal care settings in Cairo, Egypt.",
+      "date": "2026-12-16",
+      "journal": "PLOS global public health",
+      "category": "Simulation",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1371/journal.pgph.0006415"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1111/tme.70160",
+      "doi": "10.1111/tme.70160",
+      "pmid": "43196677",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "title": "Alloimmunisation to D antigen in pregnancy: Lessons from 12 years of SHOT data.",
+      "date": "2026-12-16",
+      "journal": "Transfusion medicine (Oxford, England)",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1111/tme.70160"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1071/SH26025",
+      "doi": "10.1071/SH26025",
+      "pmid": "42950354",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "title": "Body mass index and major surgical complications in outpatient surgical abortion: an Australia-wide case-control study.",
+      "date": "2026-12-17",
+      "journal": "Sexual health",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1071/SH26025"
     }
   ],
   "backfill_completed": true
