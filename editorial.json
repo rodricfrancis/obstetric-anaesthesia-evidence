@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "articles": [
     {
       "id": "10.1186/s44158-026-00467-8",
@@ -41,6 +41,34 @@
       "doi": "10.1016/j.bja.2026.01.007",
       "url": "https://doi.org/10.1016/j.bja.2026.01.007",
       "status": "AI-appraised · abstract only · clinician review pending · source verified 2026-12-16",
+      "review_state": "ai-appraised"
+    },
+    {
+      "id": "10.1016/j.bjao.2026.100896",
+      "pmid": "43106870",
+      "date": "2026-11-20",
+      "journal": "BJA Open",
+      "category": "Maternal safety",
+      "title": "Obstetric anaesthesia quality benchmarking and between-unit variation in a regional UK hospital network. The GOAL Process, Outcome and Structure Targets (GOALPOSTs) multicentre audit and feedback programme.",
+      "summary": "Audit of 22 NHS units covering 156,908 deliveries: 4/15 units reporting all 11 measures met every benchmark (27%, 95% CI 8–55%). All measures varied between units.",
+      "critique": "Full-text appraisal. Large pragmatic UK audit, but voluntary participation, incomplete submissions, inconsistent definitions and aggregate data without case-mix adjustment limit interpretation. Feedback was not evaluated causally. Use standardised denominators, balancing measures and risk adjustment before comparing units; no evidence of improved maternal or neonatal outcomes from benchmarking itself.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815206/",
+      "doi": "10.1016/j.bjao.2026.100896",
+      "status": "AI-appraised · full text · clinician review pending · source verified 2026-12-18",
+      "review_state": "ai-appraised"
+    },
+    {
+      "id": "10.1016/j.ejogrb.2026.115429",
+      "pmid": "42735539",
+      "date": "2026-09-08",
+      "journal": "European Journal of Obstetrics & Gynecology and Reproductive Biology",
+      "category": "Simulation",
+      "title": "Impact of simulation training on success of vacuum-assisted vaginal delivery and external cephalic version in clinical practice: a randomized controlled trial",
+      "summary": "Geneva RCT of 50 residents: 583 vacuum deliveries and 214 external cephalic versions. No statistically significant improvement in independent procedural success (adjusted OR 0.66, 95% CI 0.41–1.05; and 1.30, 0.70–2.40, respectively).",
+      "critique": "Full-text appraisal. Random allocation and clinician-clustered analysis with actual clinical outcomes are strengths. Unblinded, single centre, 50 versus planned 68 residents, self-reported procedures and senior takeover as failure introduce uncertainty. No demonstrated complication reduction; not evidence of equivalence. Relevant to anaesthetic simulation evaluation indirectly, not an anaesthetic intervention trial. Pair simulation with supervised clinical practice and measure transfer.",
+      "url": "https://doi.org/10.1016/j.ejogrb.2026.115429",
+      "doi": "10.1016/j.ejogrb.2026.115429",
+      "status": "AI-appraised · full text · clinician review pending · source verified 2026-12-18",
       "review_state": "ai-appraised"
     }
   ]
