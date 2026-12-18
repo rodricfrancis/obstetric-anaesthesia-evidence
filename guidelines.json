@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "updates": [
     {
       "organisation": "OAA",
@@ -36,10 +36,10 @@
       "date": "2026-03-25",
       "type": "Guideline update",
       "title": "Fetal monitoring in labour (NG229)",
-      "change": "Official page records an update on 25 March 2026; specific changes have not yet been appraised.",
-      "implication": "Review updated recommendations with maternity colleagues; no anaesthetic practice change inferred from the date alone.",
+      "change": "March 2026 amendments to 1.2.9 and 1.2.10 remove prescribed recording locations for fetal heart rate and maternal pulse during intermittent auscultation, accommodating different record systems.",
+      "implication": "Documentation flexibility, not a change in monitoring frequency or anaesthetic management.",
       "url": "https://www.nice.org.uk/guidance/NG229",
-      "verified": "2026-12-16"
+      "verified": "2026-12-18"
     },
     {
       "organisation": "RCOG",
@@ -60,6 +60,26 @@
       "implication": "Review multidisciplinary peripartum pain pathways; detailed recommendation appraisal pending.",
       "url": "https://doi.org/10.1213/ANE.0000000000007237",
       "verified": "2026-12-16"
+    },
+    {
+      "organisation": "MBRRACE-UK",
+      "date": "2026-12-10",
+      "type": "Surveillance update",
+      "title": "UK maternal mortality 2023–25",
+      "change": "Maternal mortality was 17% lower than in 2020–22; direct maternal mortality remained broadly stable over that comparison and was 47% higher than in 2009–11.",
+      "implication": "Review direct maternal death prevention and equity priorities; overlapping surveillance periods and changing case mix do not establish intervention effectiveness.",
+      "url": "https://www.npeu.ox.ac.uk/news/2933-latest-statistics-show-a-significant-decrease-in-uk-maternal-death-rates-but-inequalities-remain",
+      "verified": "2026-12-18"
+    },
+    {
+      "organisation": "RCOG",
+      "date": "2026-12-10",
+      "type": "Policy response — not clinical guidance",
+      "title": "RCOG and RCM response to phase one maternity and neonatal action plan",
+      "change": "Colleges welcome continuity of care, triage investment and equity ambitions but call for safe staffing, protected training time and sustained funding.",
+      "implication": "Relevant to workforce planning and multidisciplinary simulation capacity; no new anaesthetic treatment recommendation.",
+      "url": "https://www.rcog.org.uk/news/rcog-and-rcm-respond-to-the-first-phase-of-the-maternity-and-neonatal-national-action-plan/",
+      "verified": "2026-12-18"
     }
   ]
 }
