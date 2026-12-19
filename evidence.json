@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T06:00:28+00:00",
+  "updated": "2026-12-19T06:18:21+00:00",
   "articles": [
     {
       "collection": "Clinical",
@@ -214382,6 +214382,507 @@
       "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
       "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
       "url": "https://doi.org/10.1016/j.jaccas.2026.111564"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.62347/fhbm7687",
+      "doi": "10.62347/fhbm7687",
+      "pmid": "43208108",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Influence of intrapartum fever severity on maternal and neonatal outcomes among primiparous women receiving epidural analgesia: a retrospective analysis.",
+      "date": "2026-11-15",
+      "journal": "American journal of translational research",
+      "category": "Labour analgesia",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.62347/fhbm7687"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.62347/yitt5177",
+      "doi": "10.62347/yitt5177",
+      "pmid": "43208161",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Esketamine combined with transversus abdominis plane block for cesarean section under general anesthesia: effects on maternal hemodynamics, neonatal outcomes, and peripartum mood.",
+      "date": "2026-11-15",
+      "journal": "American journal of translational research",
+      "category": "Caesarean anaesthesia",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.62347/yitt5177"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.7759/cureus.119812",
+      "doi": "10.7759/cureus.119812",
+      "pmid": "43208474",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Updated Management Options for Sickle Cell Disease in Pregnancy: A Narrative Review.",
+      "date": "2026-11-17",
+      "journal": "Cureus",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.7759/cureus.119812"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.62347/shku4522",
+      "doi": "10.62347/shku4522",
+      "pmid": "43208097",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Analysis of risk factors and clinical outcomes of postpartum hemorrhage in women of advanced maternal age.",
+      "date": "2026-11-15",
+      "journal": "American journal of translational research",
+      "category": "Haemorrhage",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.62347/shku4522"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.bpobgyn.2026.102802",
+      "doi": "10.1016/j.bpobgyn.2026.102802",
+      "pmid": "43205282",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Impact of TSH diagnostic thresholds on the diagnosis and estimated burden of subclinical hypothyroidism in pregnancy in India: A systematic review and meta-analysis.",
+      "date": "2026-12-11",
+      "journal": "Best practice & research. Clinical obstetrics & gynaecology",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.bpobgyn.2026.102802"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1111/ajo.70221",
+      "doi": "10.1111/ajo.70221",
+      "pmid": "43207357",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Obstetricians Perspectives on Vaginal Breech Birth: A Systematic Review.",
+      "date": "2026-12-01",
+      "journal": "The Australian & New Zealand journal of obstetrics & gynaecology",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1111/ajo.70221"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.3389/frph.2026.1948001",
+      "doi": "10.3389/frph.2026.1948001",
+      "pmid": "43207886",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Elevated blood pressure and stage 1 hypertension in pregnancy: Experiences in a South African setting.",
+      "date": "2026-12-03",
+      "journal": "Frontiers in reproductive health",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.3389/frph.2026.1948001"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.bpobgyn.2026.102801",
+      "doi": "10.1016/j.bpobgyn.2026.102801",
+      "pmid": "43205284",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Effectiveness of preconception non-surgical weight loss interventions on reproductive and neonatal outcomes in women with overweight or obesity: a systematic review and meta-analysis.",
+      "date": "2026-12-11",
+      "journal": "Best practice & research. Clinical obstetrics & gynaecology",
+      "category": "High-risk obstetrics",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.bpobgyn.2026.102801"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1111/jog.70644",
+      "doi": "10.1111/jog.70644",
+      "pmid": "43203445",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "source": "Europe PMC",
+      "title": "Second-Trimester Miscarriage With Candida glabrata-Associated Chorioamnionitis Without Established Risk Factors: A Case Report.",
+      "date": "2026-12-01",
+      "journal": "The journal of obstetrics and gynaecology research",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1111/jog.70644"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.ejogrb.2026.115613",
+      "doi": "10.1016/j.ejogrb.2026.115613",
+      "pmid": "43205257",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Fatigue, sleep deprivation and performance in obstetric care: Lessons from other on-call specialties and from aviation - A narrative review.",
+      "date": "2026-12-16",
+      "journal": "European journal of obstetrics, gynecology, and reproductive biology",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.ejogrb.2026.115613"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1007/s40615-026-03332-0",
+      "doi": "10.1007/s40615-026-03332-0",
+      "pmid": "43203421",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "From Reproductive Property to Obstetric Racism a Critical Race Analysis of Black Maternal Mortality.",
+      "date": "2026-12-17",
+      "journal": "Journal of racial and ethnic health disparities",
+      "category": "Maternal safety",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1007/s40615-026-03332-0"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1002/ccr3.74141",
+      "doi": "10.1002/ccr3.74141",
+      "pmid": "43208578",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Uterus Didelphys With a Longitudinal Vaginal Septum Diagnosed During Preterm Labour, Followed by Early Neonatal Death: A Case Report From Ghana.",
+      "date": "2026-12-17",
+      "journal": "Clinical case reports",
+      "category": "Labour analgesia",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1002/ccr3.74141"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.jaccas.2026.111823",
+      "doi": "10.1016/j.jaccas.2026.111823",
+      "pmid": "43210142",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "source": "Europe PMC",
+      "title": "Very High-Risk Pregnancy in an Uncorrected Univentricular Heart: Limits of Cardiovascular Adaptation.",
+      "date": "2026-12-17",
+      "journal": "JACC. Case reports",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.jaccas.2026.111823"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1177/19345798261518135",
+      "doi": "10.1177/19345798261518135",
+      "pmid": "43209064",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "The transformation of medical knowledge in neonatal resuscitation: The Greek experience from the 18th century to the present.",
+      "date": "2026-12-18",
+      "journal": "Journal of neonatal-perinatal medicine",
+      "category": "Critical care",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1177/19345798261518135"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1002/puh2.70487",
+      "doi": "10.1002/puh2.70487",
+      "pmid": "43208447",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Sociodemographic Determinants of Perceived Institutional Collapse of Social Services in Eastern Tigrai, Ethiopia: A Convergent Parallel Mixed-Methods Study.",
+      "date": "2026-12-17",
+      "journal": "Public health challenges",
+      "category": "Critical care",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1002/puh2.70487"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.12688/gatesopenres.16405.1",
+      "doi": "10.12688/gatesopenres.16405.1",
+      "pmid": "43207645",
+      "publication_types": [
+        "Letter",
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Optimizing maternal care for better neonatal outcomes in Africa.",
+      "date": "2026-12-15",
+      "journal": "Gates open research",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.12688/gatesopenres.16405.1"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.4103/aam.aam_1044_26",
+      "doi": "10.4103/aam.aam_1044_26",
+      "pmid": "43207627",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Ultrasound-guided Inferior Vena Cava Measurements versus Perfusion Index for Predicting Spinal Hypotension in Indian Partuirants Undergoing Lower-segment Cesarean Section.",
+      "date": "2026-12-18",
+      "journal": "Annals of African medicine",
+      "category": "Haemodynamics",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.4103/aam.aam_1044_26"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.jogc.2026.103589",
+      "doi": "10.1016/j.jogc.2026.103589",
+      "pmid": "43205586",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "The syndemic impacts of COVID-19 and anti-Black racism on the obstetrical experiences of Black and African Nova Scotians: A critical qualitative study.",
+      "date": "2026-12-17",
+      "journal": "Journal of obstetrics and gynaecology Canada : JOGC = Journal d'obstetrique et gynecologie du Canada : JOGC",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.jogc.2026.103589"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1002/14651858.cd004905.pub7",
+      "doi": "10.1002/14651858.cd004905.pub7",
+      "pmid": "43205459",
+      "publication_types": [
+        "Meta-Analysis",
+        "Systematic Review",
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Multiple micronutrient supplementation for women during pregnancy in low- and middle-income countries.",
+      "date": "2026-12-18",
+      "journal": "The Cochrane database of systematic reviews",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1002/14651858.cd004905.pub7"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.4103/aam.aam_1241_26",
+      "doi": "10.4103/aam.aam_1241_26",
+      "pmid": "43207346",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Maternal Triglyceride-to-high-density Lipoprotein Ratio and Fetal Overgrowth in Nonobese, Nondiabetic Pregnancies.",
+      "date": "2026-12-17",
+      "journal": "Annals of African medicine",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.4103/aam.aam_1241_26"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1080/1028415x.2026.2776360",
+      "doi": "10.1080/1028415x.2026.2776360",
+      "pmid": "43210267",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Maternal high-fructose intake during preconception and gestation alters metabolic, reproductive, and neurobiological outcomes in rat dams and their offspring.",
+      "date": "2026-12-18",
+      "journal": "Nutritional neuroscience",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1080/1028415x.2026.2776360"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.ejogrb.2026.115618",
+      "doi": "10.1016/j.ejogrb.2026.115618",
+      "pmid": "43205262",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Prevalence and risk factors of moderate-to-severe puerperal anemia in high-altitude Tibetan mothers: a single-center retrospective study.",
+      "date": "2026-12-16",
+      "journal": "European journal of obstetrics, gynecology, and reproductive biology",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.ejogrb.2026.115618"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.4103/ijph.ijph_1185_24",
+      "doi": "10.4103/ijph.ijph_1185_24",
+      "pmid": "43209072",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Maternal Mortality and Maternal Healthcare Services Utilization in Assam: Evidence from Health Management and Information System (2015-2016 and 2020-2021) and National Family Health Survey IV and V.",
+      "date": "2026-12-18",
+      "journal": "Indian journal of public health",
+      "category": "Maternal safety",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.4103/ijph.ijph_1185_24"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1371/journal.pdig.0001884",
+      "doi": "10.1371/journal.pdig.0001884",
+      "pmid": "43204590",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Machine learning algorithm for prediction of miscarriage, stillbirth, and neonatal mortality in Zambia.",
+      "date": "2026-12-17",
+      "journal": "PLOS digital health",
+      "category": "Maternal safety",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1371/journal.pdig.0001884"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1177/15248399261515750",
+      "doi": "10.1177/15248399261515750",
+      "pmid": "43207404",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Understanding How Public Libraries Can Support Maternal and Infant Health: An Exploratory Qualitative Study With Public Library Practitioners Across the United States.",
+      "date": "2026-12-17",
+      "journal": "Health promotion practice",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1177/15248399261515750"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1002/puh2.70483",
+      "doi": "10.1002/puh2.70483",
+      "pmid": "43208468",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Addressing Barriers to Optimal Infant and Young Child Feeding Practices in Sub-Saharan Africa.",
+      "date": "2026-12-17",
+      "journal": "Public health challenges",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1002/puh2.70483"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.adaj.2026.08.024",
+      "doi": "10.1016/j.adaj.2026.08.024",
+      "pmid": "43210161",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Pregnancy and birth outcomes after third-molar extraction during pregnancy: A retrospective case series.",
+      "date": "2026-12-17",
+      "journal": "Journal of the American Dental Association (1939)",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.adaj.2026.08.024"
     }
   ],
   "backfill_completed": true
