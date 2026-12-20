@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T06:18:21+00:00",
+  "updated": "2026-12-20T05:54:38+00:00",
   "articles": [
     {
       "collection": "Clinical",
@@ -214883,6 +214883,279 @@
       "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
       "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
       "url": "https://doi.org/10.1016/j.adaj.2026.08.024"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1001/jamahealthforum.2026.4733",
+      "doi": "10.1001/jamahealthforum.2026.4733",
+      "pmid": "43210528",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Hospital Racial Composition and Medicaid-Covered Childbirth Expenditures.",
+      "date": "2026-12-04",
+      "journal": "JAMA health forum",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1001/jamahealthforum.2026.4733"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1097/md.0000000000051221",
+      "doi": "10.1097/md.0000000000051221",
+      "pmid": "43210615",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Effect of scenario-based simulation combined with continuous supportive nursing on maternal role adaptation and psychological resilience in high-risk pregnancies: A prospective non-randomized controlled study.",
+      "date": "2026-12-01",
+      "journal": "Medicine",
+      "category": "Simulation",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1097/md.0000000000051221"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.ejogrb.2026.115605",
+      "doi": "10.1016/j.ejogrb.2026.115605",
+      "pmid": "43211428",
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Birthing centre size and service configuration across Europe: A multinational survey of EBCOG member countries.",
+      "date": "2026-12-14",
+      "journal": "European journal of obstetrics, gynecology, and reproductive biology",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.ejogrb.2026.115605"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1111/jpc.70682",
+      "doi": "10.1111/jpc.70682",
+      "pmid": "43212849",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Maternal Anaesthesia and Analgesia and 5-Year FSIQ in Extremely Preterm Infants.",
+      "date": "2026-12-18",
+      "journal": "Journal of paediatrics and child health",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1111/jpc.70682"
+    },
+    {
+      "collection": "Clinical",
+      "id": "PMID 43080075",
+      "doi": null,
+      "pmid": "43080075",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "source": "Europe PMC",
+      "title": "Successful Cesarean Deliveries Under Spinal Anesthesia in Two Pregnancies in a Woman With Hermansky-Pudlak Syndrome: A Case Report.",
+      "date": "2026-12-20",
+      "journal": "The Tokai journal of experimental and clinical medicine",
+      "category": "Caesarean anaesthesia",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43080075/"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1002/uog.70405",
+      "doi": "10.1002/uog.70405",
+      "pmid": "43210935",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Simulation-based intrapartum ultrasound: training today for the labor ward of tomorrow.",
+      "date": "2026-12-18",
+      "journal": "Ultrasound in obstetrics & gynecology : the official journal of the International Society of Ultrasound in Obstetrics and Gynecology",
+      "category": "Simulation",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1002/uog.70405"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.physbeh.2026.115587",
+      "doi": "10.1016/j.physbeh.2026.115587",
+      "pmid": "43211962",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Preconceptional circadian disruption impairs reproductive outcomes in female mice.",
+      "date": "2026-12-18",
+      "journal": "Physiology & behavior",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.physbeh.2026.115587"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1111/jebm.70220",
+      "doi": "10.1111/jebm.70220",
+      "pmid": "43210507",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Global, Regional, and National Burden of Maternal Disorders in Women of Childbearing Age, 1990-2021, and Projections to 2050: A Systematic Analysis of the Global Burden of Disease Study 2021.",
+      "date": "2026-12-18",
+      "journal": "Journal of evidence-based medicine",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1111/jebm.70220"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1371/journal.pone.0364745",
+      "doi": "10.1371/journal.pone.0364745",
+      "pmid": "43210836",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Geographical and sociodemographic differences in the prevalence of cardiovascular disease in pregnancy: A Swedish registry-based study covering 2012-2019.",
+      "date": "2026-12-18",
+      "journal": "PloS one",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1371/journal.pone.0364745"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.langlo.2026.104100",
+      "doi": "10.1016/j.langlo.2026.104100",
+      "pmid": "43211665",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Achieving equitable newborn care in Pakistan, including mortality trends, health-system readiness, and implementation priorities: a mixed-methods national case study.",
+      "date": "2026-12-18",
+      "journal": "The Lancet. Global health",
+      "category": "Maternal safety",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.langlo.2026.104100"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1186/s40900-026-01022-z",
+      "doi": "10.1186/s40900-026-01022-z",
+      "pmid": "43212606",
+      "publication_types": [
+        "Letter"
+      ],
+      "source": "Europe PMC",
+      "title": "When design is the intervention: co-producing knowledge to address racism in maternity care.",
+      "date": "2026-12-18",
+      "journal": "Research involvement and engagement",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1186/s40900-026-01022-z"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1371/journal.pone.0364619",
+      "doi": "10.1371/journal.pone.0364619",
+      "pmid": "43210789",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Women's empowerment and other maternal, child, and household determinants of Vitamin A supplementation coverage among children in 28 sub-Saharan African countries.",
+      "date": "2026-12-18",
+      "journal": "PloS one",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1371/journal.pone.0364619"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1136/bmjmed-2025-001968",
+      "doi": "10.1136/bmjmed-2025-001968",
+      "pmid": "43212059",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Pathophysiology, diagnosis, and management of late fetal growth restriction.",
+      "date": "2026-12-18",
+      "journal": "BMJ medicine",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1136/bmjmed-2025-001968"
+    },
+    {
+      "collection": "Clinical",
+      "id": "PMID 20301438",
+      "doi": null,
+      "pmid": "20301438",
+      "publication_types": [
+        "Review"
+      ],
+      "source": "Europe PMC",
+      "title": "Pompe Disease",
+      "date": "2026-12-17",
+      "journal": "Source metadata pending",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20301438/"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1007/s00345-026-06987-w",
+      "doi": "10.1007/s00345-026-06987-w",
+      "pmid": "43212322",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Managing urolithiasis in pregnancy: can machine learning refine our surgical strategy? An EAU endourology VISION AI study.",
+      "date": "2026-12-18",
+      "journal": "World journal of urology",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1007/s00345-026-06987-w"
     }
   ],
   "backfill_completed": true
