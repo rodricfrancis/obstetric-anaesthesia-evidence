@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:54:38+00:00",
+  "updated": "2026-12-21T06:21:02+00:00",
   "articles": [
     {
       "collection": "Clinical",
@@ -215156,6 +215156,24 @@
       "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
       "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
       "url": "https://doi.org/10.1007/s00345-026-06987-w"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1515/jpm-2026-0622",
+      "doi": "10.1515/jpm-2026-0622",
+      "pmid": "43212231",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Outcome-based hemoglobin thresholds for predicting postpartum transfusion.",
+      "date": "2026-12-21",
+      "journal": "Journal of perinatal medicine",
+      "category": "Haemorrhage",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1515/jpm-2026-0622"
     }
   ],
   "backfill_completed": true
