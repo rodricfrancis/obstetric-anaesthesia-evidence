@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T06:08:33+00:00",
+  "updated": "2026-12-23T06:07:41+00:00",
   "articles": [
     {
       "collection": "Clinical",
@@ -215589,6 +215589,358 @@
       "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
       "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
       "url": "https://doi.org/10.1016/j.nedt.2026.107565"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.2147/ijwh.s642476",
+      "doi": "10.2147/ijwh.s642476",
+      "pmid": "43225624",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Quality of Intrapartum and Immediate Postpartum Care in Conflict-Affected Settings: A Direct Observation Study in Selected Health Facilities in South Kivu, Democratic Republic of the Congo, and Yobe State, Nigeria.",
+      "date": "2026-12-17",
+      "journal": "International journal of women's health",
+      "category": "Postpartum care",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.2147/ijwh.s642476"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1097/grf.0000000000001079",
+      "doi": "10.1097/grf.0000000000001079",
+      "pmid": "43218899",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Clinical Obstetrics and Gynecology Models of Cardio-Obstetric Care in the 21st Century.",
+      "date": "2026-12-18",
+      "journal": "Clinical obstetrics and gynecology",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1097/grf.0000000000001079"
+    },
+    {
+      "collection": "Clinical",
+      "id": "PMID 43226390",
+      "doi": null,
+      "pmid": "43226390",
+      "publication_types": [
+        "Comparative Study",
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "The Effect of Preoperative Oral Melatonin on Postoperative Pain Control after Cesarean Section: A Dose-Comparison Study.",
+      "date": "2026-12-01",
+      "journal": "Pain physician",
+      "category": "Postpartum care",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226390/"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.crwh.2026.e00877",
+      "doi": "10.1016/j.crwh.2026.e00877",
+      "pmid": "43219719",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports",
+        "case-report"
+      ],
+      "source": "Europe PMC",
+      "title": "Doppler-guided transvaginal microwave ablation for hypervascular retained products of conception persisting after uterine artery embolization: a case report.",
+      "date": "2026-12-05",
+      "journal": "Case reports in women's health",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.crwh.2026.e00877"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.bas.2026.107763",
+      "doi": "10.1016/j.bas.2026.107763",
+      "pmid": "43219748",
+      "publication_types": [
+        "other",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Consensus guidelines for the management of pregnant women with moderate to severe traumatic brain injury in countries with limited resources.",
+      "date": "2026-12-10",
+      "journal": "Brain & spine",
+      "category": "Guidelines",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.bas.2026.107763"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.xagr.2026.100725",
+      "doi": "10.1016/j.xagr.2026.100725",
+      "pmid": "43219455",
+      "publication_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Amniocentesis before physical exam-indicated cerclage placement and time to delivery.",
+      "date": "2026-11-20",
+      "journal": "AJOG global reports",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.xagr.2026.100725"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.7759/cureus.120030",
+      "doi": "10.7759/cureus.120030",
+      "pmid": "43225446",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Multimodality Imaging Insights Into Acute Gynaecologic Presentations: Key Findings and Diagnostic Pitfalls.",
+      "date": "2026-11-21",
+      "journal": "Cureus",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.7759/cureus.120030"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1080/14767058.2026.2762611",
+      "doi": "10.1080/14767058.2026.2762611",
+      "pmid": "43218147",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Scenario-based prioritization of conservative intrapartum management for abnormal cardiotocography: a narrative review.",
+      "date": "2026-12-20",
+      "journal": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1080/14767058.2026.2762611"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.nedt.2026.107578",
+      "doi": "10.1016/j.nedt.2026.107578",
+      "pmid": "43222945",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "High-fidelity simulation for breech birth management in female midwifery students: A randomised controlled trial.",
+      "date": "2026-12-19",
+      "journal": "Nurse education today",
+      "category": "Simulation",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.nedt.2026.107578"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1080/14767058.2026.2763261",
+      "doi": "10.1080/14767058.2026.2763261",
+      "pmid": "43218148",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Can Robson's Ten-Group Classification System help to audit perinatal mortality? Experiences from a referral hospital in South Ethiopia.",
+      "date": "2026-12-20",
+      "journal": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
+      "category": "Maternal safety",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1080/14767058.2026.2763261"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1002/hsr2.73663",
+      "doi": "10.1002/hsr2.73663",
+      "pmid": "43225254",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Population Policies and Temporal Trends in Fertility, Maternal Health, and Child Health Indicators in Khuzestan Province, Iran: A Mixed-Methods Study.",
+      "date": "2026-12-20",
+      "journal": "Health science reports",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1002/hsr2.73663"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1080/14767058.2026.2730833",
+      "doi": "10.1080/14767058.2026.2730833",
+      "pmid": "43223623",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Maternal colostrum in preterm infants: from passive transfer to mucosal immune priming.",
+      "date": "2026-12-21",
+      "journal": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1080/14767058.2026.2730833"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1007/s11695-026-09105-2",
+      "doi": "10.1007/s11695-026-09105-2",
+      "pmid": "43224153",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Surgical Management of Internal Hernia and Intussusception During Pregnancy After Roux en Y Gastric Bypass.",
+      "date": "2026-12-22",
+      "journal": "Obesity surgery",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1007/s11695-026-09105-2"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1136/bcr-2026-277282",
+      "doi": "10.1136/bcr-2026-277282",
+      "pmid": "43223854",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "source": "Europe PMC",
+      "title": "Management of thymoma in second trimester of pregnancy.",
+      "date": "2026-12-21",
+      "journal": "BMJ case reports",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1136/bcr-2026-277282"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1371/journal.pone.0351614",
+      "doi": "10.1371/journal.pone.0351614",
+      "pmid": "43222365",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Exploring barriers and facilitators to integrating patient navigators into maternal and child healthcare in Romania.",
+      "date": "2026-12-21",
+      "journal": "PloS one",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1371/journal.pone.0351614"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.52054/fvvo.2026.383",
+      "doi": "10.52054/fvvo.2026.383",
+      "pmid": "43220035",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Laparoscopic management of subserosal pregnancy using a sequential haemostatic strategy.",
+      "date": "2026-12-21",
+      "journal": "Facts, views & vision in ObGyn",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.52054/fvvo.2026.383"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.bios.2026.119530",
+      "doi": "10.1016/j.bios.2026.119530",
+      "pmid": "43223012",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "A gradient-exposure organoid-on-chip reveals fraction-dependent temporal dysregulation of developmental proteins in cerebral organoids under sustained low-dose inflammation.",
+      "date": "2026-12-20",
+      "journal": "Biosensors & bioelectronics",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.bios.2026.119530"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.2903/j.efsa.2026.12476",
+      "doi": "10.2903/j.efsa.2026.12476",
+      "pmid": "43225625",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Joint animal and public health risk assessment of Shamonda virus in the European Union.",
+      "date": "2026-12-21",
+      "journal": "EFSA journal. European Food Safety Authority",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.2903/j.efsa.2026.12476"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/s2352-3018(26)00256-0",
+      "doi": "10.1016/s2352-3018(26)00256-0",
+      "pmid": "43223213",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Comparative efficacy and safety of second-line ART for people living with HIV with inadequate virological response to NNRTI-based first-line therapy: a systematic review and network meta-analyses.",
+      "date": "2026-12-21",
+      "journal": "The lancet. HIV",
+      "category": "Maternal safety",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/s2352-3018(26)00256-0"
     }
   ],
   "backfill_completed": true
