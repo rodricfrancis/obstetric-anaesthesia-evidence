@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T06:07:41+00:00",
+  "updated": "2026-12-24T06:10:32+00:00",
   "articles": [
     {
       "collection": "Clinical",
@@ -215941,6 +215941,207 @@
       "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
       "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
       "url": "https://doi.org/10.1016/s2352-3018(26)00256-0"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.15620/cdc/252483",
+      "doi": "10.15620/cdc/252483",
+      "pmid": "43227595",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Infant Mortality by Maternal Education for Women Age 25 and Older: United States, 2017-2024.",
+      "date": "2026-12-01",
+      "journal": "National vital statistics reports : from the Centers for Disease Control and Prevention, National Center for Health Statistics, National Vital Statistics System",
+      "category": "Maternal safety",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.15620/cdc/252483"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1002/bdr2.70150",
+      "doi": "10.1002/bdr2.70150",
+      "pmid": "43229455",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "A Natural Defense for Mothers and Fetal Organs: Ameliorative Effects of Moringa oleifera Against Beta-Cyfluthrin Exposure in Pregnancy.",
+      "date": "2026-12-01",
+      "journal": "Birth defects research",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1002/bdr2.70150"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.7759/cureus.120067",
+      "doi": "10.7759/cureus.120067",
+      "pmid": "43229843",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Maternal and Fetal Outcomes in Women With Preeclampsia: A Narrative Review.",
+      "date": "2026-11-21",
+      "journal": "Cureus",
+      "category": "High-risk obstetrics",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.7759/cureus.120067"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1001/jamanetworkopen.2026.50207",
+      "doi": "10.1001/jamanetworkopen.2026.50207",
+      "pmid": "43226989",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Intersectional Perinatal Disparities Among Ethnoracial Minority Same-Gender Couples.",
+      "date": "2026-12-01",
+      "journal": "JAMA network open",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2026.50207"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1136/rapm-2026-108365",
+      "doi": "10.1136/rapm-2026-108365",
+      "pmid": "43126635",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Bleeding complications associated with indwelling epidural catheters in patients under antithrombotic therapy.",
+      "date": "2026-12-22",
+      "journal": "Regional anesthesia and pain medicine",
+      "category": "Labour analgesia",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1136/rapm-2026-108365"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1136/rapm-2026-108217",
+      "doi": "10.1136/rapm-2026-108217",
+      "pmid": "43025896",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Association between cerebrospinal fluid confirmation during attempted combined spinal-epidural placement and documented early neuraxial analgesic failure: a retrospective cohort study.",
+      "date": "2026-12-22",
+      "journal": "Regional anesthesia and pain medicine",
+      "category": "Labour analgesia",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1136/rapm-2026-108217"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.langlo.2026.104128",
+      "doi": "10.1016/j.langlo.2026.104128",
+      "pmid": "43227957",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Research priorities to improve the prevention, detection, and management of maternal infections and sepsis.",
+      "date": "2026-12-22",
+      "journal": "The Lancet. Global health",
+      "category": "Critical care",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.langlo.2026.104128"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1177/0310057x261505475",
+      "doi": "10.1177/0310057x261505475",
+      "pmid": "43230592",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Apheresis-based rescue therapy for severe hypertriglyceridaemic pancreatitis complicating pregnancy.",
+      "date": "2026-12-23",
+      "journal": "Anaesthesia and intensive care",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1177/0310057x261505475"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.wombi.2026.102451",
+      "doi": "10.1016/j.wombi.2026.102451",
+      "pmid": "43227829",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Midwives as clinical educators in undergraduate medical education: A scoping review.",
+      "date": "2026-12-22",
+      "journal": "Women and birth : journal of the Australian College of Midwives",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.wombi.2026.102451"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1111/1556-4029.70558",
+      "doi": "10.1111/1556-4029.70558",
+      "pmid": "43229387",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Fatal suicidal acts during and after pregnancy: A 10-year medico-legal analysis of reproductive and psychosocial circumstances.",
+      "date": "2026-12-22",
+      "journal": "Journal of forensic sciences",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1111/1556-4029.70558"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1080/20469047.2026.2783535",
+      "doi": "10.1080/20469047.2026.2783535",
+      "pmid": "43230981",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Epidemiology, clinical characteristics, and outcomes of congenital syphilis: a 4-year retrospective study in the NICU at Calmette Hospital, Cambodia.",
+      "date": "2026-12-23",
+      "journal": "Paediatrics and international child health",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1080/20469047.2026.2783535"
     }
   ],
   "backfill_completed": true
