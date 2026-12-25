@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T06:10:32+00:00",
+  "updated": "2026-12-25T06:20:27+00:00",
   "articles": [
     {
       "collection": "Clinical",
@@ -216142,6 +216142,408 @@
       "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
       "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
       "url": "https://doi.org/10.1080/20469047.2026.2783535"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.3390/pathophysiology33040107",
+      "doi": "10.3390/pathophysiology33040107",
+      "pmid": "43239343",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Maternal Sepsis During Pregnancy and the Postpartum Period: Pathophysiology, Diagnosis, and Management-A Narrative Review.",
+      "date": "2026-12-15",
+      "journal": "Pathophysiology : the official journal of the International Society for Pathophysiology",
+      "category": "Critical care",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.3390/pathophysiology33040107"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.ijoa.2026.105341",
+      "doi": "10.1016/j.ijoa.2026.105341",
+      "pmid": "43233764",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "'Investigating equity of provision of labour epidural analgesia using a comprehensive maternity management information system: a retrospective study (2022-2025)'.",
+      "date": "2026-12-10",
+      "journal": "International journal of obstetric anesthesia",
+      "category": "Labour analgesia",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.ijoa.2026.105341"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.ijoa.2026.105335",
+      "doi": "10.1016/j.ijoa.2026.105335",
+      "pmid": "43233763",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Patient perception of respiratory compromise during spinal anaesthesia for caesarean delivery: a prospective observational study.",
+      "date": "2026-11-30",
+      "journal": "International journal of obstetric anesthesia",
+      "category": "Caesarean anaesthesia",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.ijoa.2026.105335"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.ijoa.2026.105340",
+      "doi": "10.1016/j.ijoa.2026.105340",
+      "pmid": "43233762",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Automated cumulative sum (CUSUM) platform for labor epidural training: a pilot implementation study.",
+      "date": "2026-12-07",
+      "journal": "International journal of obstetric anesthesia",
+      "category": "Simulation",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.ijoa.2026.105340"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.3389/fcimb.2026.1982312",
+      "doi": "10.3389/fcimb.2026.1982312",
+      "pmid": "43236059",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Maternal-neonatal listeriosis in the sequencing era: clinical virulence, antimicrobial resistance, and the maternal-fetal interface.",
+      "date": "2026-12-09",
+      "journal": "Frontiers in cellular and infection microbiology",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.3389/fcimb.2026.1982312"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.3760/cma.j.cn112141-20260715-00379",
+      "doi": "10.3760/cma.j.cn112141-20260715-00379",
+      "pmid": "43235614",
+      "publication_types": [
+        "Validation Study",
+        "Journal Article",
+        "English Abstract"
+      ],
+      "source": "Europe PMC",
+      "title": "[Construction and validation of a risk-scoring model for predicting surgical treatment of postpartum retained products of conception].",
+      "date": "2026-12-01",
+      "journal": "Zhonghua fu chan ke za zhi",
+      "category": "Postpartum care",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.3760/cma.j.cn112141-20260715-00379"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.3390/vaccines14121063",
+      "doi": "10.3390/vaccines14121063",
+      "pmid": "43239548",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Severe Acute Respiratory Infection Caused by Respiratory Syncytial Virus and Influenza Vaccination Status Among Children Younger than One Year in Brazil, 2019-2025.",
+      "date": "2026-12-08",
+      "journal": "Vaccines",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.3390/vaccines14121063"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1002/pmf2.70527",
+      "doi": "10.1002/pmf2.70527",
+      "pmid": "43236675",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Higher hospital volume is associated with reduced maternal morbidity in placenta accreta spectrum and placenta previa: A retrospective analysis of the nationwide readmissions database.",
+      "date": "2026-12-23",
+      "journal": "Pregnancy (Hoboken, N.J.)",
+      "category": "High-risk obstetrics",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1002/pmf2.70527"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/s1473-3099(26)00626-2",
+      "doi": "10.1016/s1473-3099(26)00626-2",
+      "pmid": "43233994",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Maternal and neonatal orthoebolavirus infection during the 2026 Bundibugyo virus outbreak in the Democratic Republic of the Congo.",
+      "date": "2026-12-23",
+      "journal": "The Lancet. Infectious diseases",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/s1473-3099(26)00626-2"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1177/00031348261519500",
+      "doi": "10.1177/00031348261519500",
+      "pmid": "43237062",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Pregnancy-Related Hospitalizations Among Patients With Ostomies: Maternal and Fetal Outcomes.",
+      "date": "2026-12-24",
+      "journal": "The American surgeon",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1177/00031348261519500"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1093/bjr/tqag303",
+      "doi": "10.1093/bjr/tqag303",
+      "pmid": "43237617",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Predicting Hemorrhage Risk in Patients Undergoing Prophylactic Balloon Occlusion of the Internal Iliac Artery with Magnetic Resonance Imaging-Measured Placental Volume and Cervical Length.",
+      "date": "2026-12-24",
+      "journal": "The British journal of radiology",
+      "category": "Haemorrhage",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1093/bjr/tqag303"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1155/crog/6863997",
+      "doi": "10.1155/crog/6863997",
+      "pmid": "43236623",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "A Case Report of an Isolated Middle Cerebral Vascular Metastasis From Choriocarcinoma: A Diagnostic Enigma.",
+      "date": "2026-12-23",
+      "journal": "Case reports in obstetrics and gynecology",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1155/crog/6863997"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1177/08903344261504837",
+      "doi": "10.1177/08903344261504837",
+      "pmid": "43235826",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Breastfeeding After Maternal Acute Poisoning: Evidence-Based Clinical Guidance.",
+      "date": "2026-12-23",
+      "journal": "Journal of human lactation : official journal of International Lactation Consultant Association",
+      "category": "Postpartum care",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1177/08903344261504837"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1136/thorax-2026-225340",
+      "doi": "10.1136/thorax-2026-225340",
+      "pmid": "43234598",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Ethnicity and risk of bronchopulmonary dysplasia or death in very preterm infants: population-based retrospective cohort study.",
+      "date": "2026-12-23",
+      "journal": "Thorax",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1136/thorax-2026-225340"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.2174/0115734021516645261211112338",
+      "doi": "10.2174/0115734021516645261211112338",
+      "pmid": "43237294",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Inflammasomes in Preeclampsia: Pathophysiological Mechanisms and Emerging Diagnostic and Therapeutic Perspectives- A Narrative Review.",
+      "date": "2026-12-23",
+      "journal": "Current hypertension reviews",
+      "category": "High-risk obstetrics",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.2174/0115734021516645261211112338"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.3390/vaccines14121101",
+      "doi": "10.3390/vaccines14121101",
+      "pmid": "43239586",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Maternal Vaccination with a Recombinant Ide&lt;i&gt;&lt;sub&gt;Ssuis&lt;/sub&gt;&lt;/i&gt; Subunit Vaccine Protects Piglets Against &lt;i&gt;Streptococcus suis&lt;/i&gt; Serotype 2 and 9 Challenge and Identifies a Serological Threshold Associated with Protection.",
+      "date": "2026-12-21",
+      "journal": "Vaccines",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.3390/vaccines14121101"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.2174/0113816128534482261217055856",
+      "doi": "10.2174/0113816128534482261217055856",
+      "pmid": "43237266",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "AI-Assisted ADMET Prediction of Novel Intravenous Anesthetics and Development of Target-Controlled Infusion Models.",
+      "date": "2026-12-23",
+      "journal": "Current pharmaceutical design",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.2174/0113816128534482261217055856"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1111/1471-0528.70412",
+      "doi": "10.1111/1471-0528.70412",
+      "pmid": "43235961",
+      "publication_types": [
+        "Letter"
+      ],
+      "source": "Europe PMC",
+      "title": "Fathers Versus Mothers, or Men Versus Women? The Comparator in Paternal Pregnancy-Associated Mortality.",
+      "date": "2026-12-24",
+      "journal": "BJOG : an international journal of obstetrics and gynaecology",
+      "category": "Maternal safety",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1111/1471-0528.70412"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1155/cria/4948021",
+      "doi": "10.1155/cria/4948021",
+      "pmid": "43236303",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Volatile Anesthetic and Propofol Avoidance in a Pediatric Patient of Venezuelan Ancestry Undergoing Full-Mouth Dental Rehabilitation: A Case Report and Clinical Protocol.",
+      "date": "2026-12-22",
+      "journal": "Case reports in anesthesiology",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1155/cria/4948021"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1134/s1607672926700031",
+      "doi": "10.1134/s1607672926700031",
+      "pmid": "43231371",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "The Effect of Detailing the Trabecular Structure of Bone Phantoms on the Assessment of the Bone Marrow Dose from &lt;sup&gt;89,90&lt;/sup&gt;Sr.",
+      "date": "2026-12-23",
+      "journal": "Doklady. Biochemistry and biophysics",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1134/s1607672926700031"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1080/14760584.2026.2781725",
+      "doi": "10.1080/14760584.2026.2781725",
+      "pmid": "43235815",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Vaccine profile of mRNA-1283 for the prevention of COVID-19.",
+      "date": "2026-12-23",
+      "journal": "Expert review of vaccines",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1080/14760584.2026.2781725"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1097/aln.0000000000006567",
+      "doi": "10.1097/aln.0000000000006567",
+      "pmid": "43237471",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Rethinking Routine: Implementation of Risk-Based Pregnancy Testing Before Anesthesia in a Pediatric Health System.",
+      "date": "2026-12-24",
+      "journal": "Anesthesiology",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1097/aln.0000000000006567"
     }
   ],
   "backfill_completed": true
