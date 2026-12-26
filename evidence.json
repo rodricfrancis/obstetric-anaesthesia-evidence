@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T06:20:27+00:00",
+  "updated": "2026-12-26T05:59:44+00:00",
   "articles": [
     {
       "collection": "Clinical",
@@ -216544,6 +216544,151 @@
       "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
       "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
       "url": "https://doi.org/10.1097/aln.0000000000006567"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.ejogrb.2026.115617",
+      "doi": "10.1016/j.ejogrb.2026.115617",
+      "pmid": "43240262",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Ampicillin alone versus ampicillin plus gentamicin for intrapartum fever: A retrospective before-and-after cohort study.",
+      "date": "2026-12-16",
+      "journal": "European journal of obstetrics, gynecology, and reproductive biology",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.ejogrb.2026.115617"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.ijoa.2026.105344",
+      "doi": "10.1016/j.ijoa.2026.105344",
+      "pmid": "43240182",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Anaesthesia consent for caesarean delivery: a review incorporating the \"trauma-informed care\" paradigm to inform patients about pain during caesarean delivery.",
+      "date": "2026-12-19",
+      "journal": "International journal of obstetric anesthesia",
+      "category": "Caesarean anaesthesia",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.ijoa.2026.105344"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.ijoa.2026.105350",
+      "doi": "10.1016/j.ijoa.2026.105350",
+      "pmid": "43240181",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Airway management approaches following failed intubation during caesarean delivery: a national survey among Obstetric Anaesthetists' Association (OAA) members in the United Kingdom (2025).",
+      "date": "2026-12-19",
+      "journal": "International journal of obstetric anesthesia",
+      "category": "Airway",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.ijoa.2026.105350"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.ijoa.2026.105346",
+      "doi": "10.1016/j.ijoa.2026.105346",
+      "pmid": "43240184",
+      "publication_types": [
+        "Editorial"
+      ],
+      "source": "Europe PMC",
+      "title": "How artificial intelligence is used in obstetric anesthesia matters as much as how well it performs.",
+      "date": "2026-12-19",
+      "journal": "International journal of obstetric anesthesia",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.ijoa.2026.105346"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.ijoa.2026.105330",
+      "doi": "10.1016/j.ijoa.2026.105330",
+      "pmid": "43240183",
+      "publication_types": [
+        "Editorial"
+      ],
+      "source": "Europe PMC",
+      "title": "The Society for Obstetric Anesthesia and Perinatology Research Network: development, early outcomes, and future directions.",
+      "date": "2026-12-02",
+      "journal": "International journal of obstetric anesthesia",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.ijoa.2026.105330"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1055/a-3026-2496",
+      "doi": "10.1055/a-3026-2496",
+      "pmid": "43166884",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Social Drivers of Health and Severe Maternal Morbidity in Pregnancies Complicated by Opioid Use Disorder: A Retrospective Cohort Study.",
+      "date": "2026-12-24",
+      "journal": "American journal of perinatology",
+      "category": "Maternal safety",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1055/a-3026-2496"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.aucc.2026.101743",
+      "doi": "10.1016/j.aucc.2026.101743",
+      "pmid": "43240459",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Characteristics and outcomes of patients admitted to intensive care units in Papua New Guinea: A retrospective cohort study.",
+      "date": "2026-12-24",
+      "journal": "Australian critical care : official journal of the Confederation of Australian Critical Care Nurses",
+      "category": "Critical care",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.aucc.2026.101743"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.2196/101755",
+      "doi": "10.2196/101755",
+      "pmid": "43241418",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Heterogeneous Feature Interaction for Predicting Reproductive, Maternal, and Child Health Continuum of Care in Sub-Saharan Africa: Relation Graph Learning Approach.",
+      "date": "2026-12-24",
+      "journal": "Online journal of public health informatics",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.2196/101755"
     }
   ],
   "backfill_completed": true
