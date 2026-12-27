@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T05:59:44+00:00",
+  "updated": "2026-12-27T06:00:41+00:00",
   "articles": [
     {
       "collection": "Clinical",
@@ -216689,6 +216689,79 @@
       "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
       "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
       "url": "https://doi.org/10.2196/101755"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1111/1471-0528.70411",
+      "doi": "10.1111/1471-0528.70411",
+      "pmid": "43242038",
+      "publication_types": [
+        "Letter"
+      ],
+      "source": "Europe PMC",
+      "title": "Epidural and Obstetric Anal Sphincter Injury: Parity and Total Effect Need Cautious Interpretation.",
+      "date": "2026-12-25",
+      "journal": "BJOG : an international journal of obstetrics and gynaecology",
+      "category": "Labour analgesia",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1111/1471-0528.70411"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.ejogrb.2026.115634",
+      "doi": "10.1016/j.ejogrb.2026.115634",
+      "pmid": "43241733",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Temporal trends and impact of the COVID-19 pandemic on maternal mortality in Brazil and its major regions: a 25-Year ecological interrupted time-series study.",
+      "date": "2026-12-23",
+      "journal": "European journal of obstetrics, gynecology, and reproductive biology",
+      "category": "Maternal safety",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.ejogrb.2026.115634"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.ejogrb.2026.115635",
+      "doi": "10.1016/j.ejogrb.2026.115635",
+      "pmid": "43241736",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Japan-wide prefectural variation in recorded labor analgesia use in 2020 and 2023: A repeated cross-sectional study.",
+      "date": "2026-12-24",
+      "journal": "European journal of obstetrics, gynecology, and reproductive biology",
+      "category": "Labour analgesia",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.ejogrb.2026.115635"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.jtherbio.2026.104665",
+      "doi": "10.1016/j.jtherbio.2026.104665",
+      "pmid": "43241683",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Associations between prenatal high temperature exposure during specific gestational periods and preterm birth: A systematic review and meta-analysis.",
+      "date": "2026-12-23",
+      "journal": "Journal of thermal biology",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.jtherbio.2026.104665"
     }
   ],
   "backfill_completed": true
