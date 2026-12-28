@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T06:00:41+00:00",
+  "updated": "2026-12-28T06:21:49+00:00",
   "articles": [
     {
       "collection": "Clinical",
@@ -216762,6 +216762,96 @@
       "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
       "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
       "url": "https://doi.org/10.1016/j.jtherbio.2026.104665"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1097/aog.0000000000006510",
+      "doi": "10.1097/aog.0000000000006510",
+      "pmid": "43242687",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Characteristics and Frequencies of End-Organ Injury in Maternal Sepsis.",
+      "date": "2026-12-22",
+      "journal": "Obstetrics and gynecology",
+      "category": "Critical care",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1097/aog.0000000000006510"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1097/aog.0000000000006512",
+      "doi": "10.1097/aog.0000000000006512",
+      "pmid": "43243519",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Aspirin Dose and Risk of Postpartum Hemorrhage.",
+      "date": "2026-12-22",
+      "journal": "Obstetrics and gynecology",
+      "category": "Haemorrhage",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1097/aog.0000000000006512"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.psj.2026.108202",
+      "doi": "10.1016/j.psj.2026.108202",
+      "pmid": "43243011",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Genome-wide association and functional characterization identify candidate regulatory variants associated with embryonic mortality in Wenchang chickens.",
+      "date": "2026-12-02",
+      "journal": "Poultry science",
+      "category": "Maternal safety",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.psj.2026.108202"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.joms.2026.12.004",
+      "doi": "10.1016/j.joms.2026.12.004",
+      "pmid": "43243081",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Clinical and Radiographic Evaluation of Local Application of Melatonin on Postoperative Outcomes After Surgical Removal of Impacted Mandibular Third Molar: A Randomized Controlled Study.",
+      "date": "2026-12-11",
+      "journal": "Journal of oral and maxillofacial surgery : official journal of the American Association of Oral and Maxillofacial Surgeons",
+      "category": "Postpartum care",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.joms.2026.12.004"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1515/jpm-2026-0586",
+      "doi": "10.1515/jpm-2026-0586",
+      "pmid": "43242714",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Only 12 of 54 cohorts separate absent from reversed umbilical artery flow.",
+      "date": "2026-12-28",
+      "journal": "Journal of perinatal medicine",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1515/jpm-2026-0586"
     }
   ],
   "backfill_completed": true
