@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T06:45:03+00:00",
+  "updated": "2026-12-30T06:11:55+00:00",
   "articles": [
     {
       "collection": "Clinical",
@@ -217579,6 +217579,192 @@
       "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
       "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
       "url": "https://doi.org/10.1111/jmwh.70239"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.ijoa.2026.105347",
+      "doi": "10.1016/j.ijoa.2026.105347",
+      "pmid": "43250385",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "source": "Europe PMC",
+      "title": "The clinical importance of test method and measuring functional fibrinogen levels during postpartum haemorrhage: a report of two cases.",
+      "date": "2026-12-19",
+      "journal": "International journal of obstetric anesthesia",
+      "category": "Haemorrhage",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.ijoa.2026.105347"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.ijoa.2026.105342",
+      "doi": "10.1016/j.ijoa.2026.105342",
+      "pmid": "43250383",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "source": "Europe PMC",
+      "title": "Ultrasound-guided genicular nerve block for localized knee pain during vaso-occlusive crisis in pregnancy with sickle cell disease: a case report.",
+      "date": "2026-12-19",
+      "journal": "International journal of obstetric anesthesia",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.ijoa.2026.105342"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.5826/dpc.16s2a8293",
+      "doi": "10.5826/dpc.16s2a8293",
+      "pmid": "43250252",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Expert Recommendations for the Diagnosis, Management and Follow-Up of Atypical Melanocytic Lesions and Melanoma in Special Populations.",
+      "date": "2026-12-01",
+      "journal": "Dermatology practical & conceptual",
+      "category": "Guidelines",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.5826/dpc.16s2a8293"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.7759/cureus.121787",
+      "doi": "10.7759/cureus.121787",
+      "pmid": "43252171",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "source": "Europe PMC",
+      "title": "Continuous Spinal Anesthesia for Cesarean Delivery in a Parturient With Severe Cerebrovascular Takayasu Arteritis: A Case Report.",
+      "date": "2026-12-27",
+      "journal": "Cureus",
+      "category": "Caesarean anaesthesia",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.7759/cureus.121787"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1136/bcr-2026-277088",
+      "doi": "10.1136/bcr-2026-277088",
+      "pmid": "43251177",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "source": "Europe PMC",
+      "title": "Ruptured uterine artery pseudoaneurysm in a chronic hypertensive patient after caesarean delivery.",
+      "date": "2026-12-28",
+      "journal": "BMJ case reports",
+      "category": "Caesarean anaesthesia",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1136/bcr-2026-277088"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1177/15404153261518870",
+      "doi": "10.1177/15404153261518870",
+      "pmid": "43252481",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Perinatal Outcomes of Cesarean Section Versus Vaginal Delivery in Preterm Pregnancies with Cephalic Presentation: A Retrospective Cohort Study 2015-2018 in Guadalajara, México.",
+      "date": "2026-12-29",
+      "journal": "Hispanic health care international : the official journal of the National Association of Hispanic Nurses",
+      "category": "Caesarean anaesthesia",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1177/15404153261518870"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1097/mcg.0000000000002491",
+      "doi": "10.1097/mcg.0000000000002491",
+      "pmid": "43251598",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Prevalence and Predictors of Positive Postpartum Mental Health Screens in Patients With Inflammatory Bowel Disease: A Multicenter Analysis.",
+      "date": "2026-12-29",
+      "journal": "Journal of clinical gastroenterology",
+      "category": "Postpartum care",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1097/mcg.0000000000002491"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.jogoh.2026.103368",
+      "doi": "10.1016/j.jogoh.2026.103368",
+      "pmid": "43250814",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "External validation of an antenatal calculator for predicting vaginal birth after cesarean in a Belgian population: a retrospective study.",
+      "date": "2026-12-28",
+      "journal": "Journal of gynecology obstetrics and human reproduction",
+      "category": "Caesarean anaesthesia",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.jogoh.2026.103368"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1111/vox.70456",
+      "doi": "10.1111/vox.70456",
+      "pmid": "43250727",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Implementation of a multidisciplinary team delivering a pragmatic patient blood management bundle of care to women with placenta accreta spectrum to reduce transfusion of blood components.",
+      "date": "2026-12-28",
+      "journal": "Vox sanguinis",
+      "category": "Haemorrhage",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1111/vox.70456"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1111/ppe.70235",
+      "doi": "10.1111/ppe.70235",
+      "pmid": "43252844",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "E-Cigarette Use Before and During Pregnancy and Sudden Unexpected Infant Death: An Ecological Study.",
+      "date": "2026-12-29",
+      "journal": "Paediatric and perinatal epidemiology",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1111/ppe.70235"
     }
   ],
   "backfill_completed": true
