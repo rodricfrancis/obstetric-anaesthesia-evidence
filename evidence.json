@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T06:17:14+00:00",
+  "updated": "2027-01-02T06:01:12+00:00",
   "articles": [
     {
       "collection": "Clinical",
@@ -218802,6 +218802,225 @@
       "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
       "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
       "url": "https://doi.org/10.1371/journal.pone.0343769"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.3389/fmed.2026.2039949",
+      "doi": "10.3389/fmed.2026.2039949",
+      "pmid": "43264312",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "source": "Europe PMC",
+      "title": "Case Report: Presumed atypical amniotic fluid embolism presenting with postpartum hemorrhage and urticaria.",
+      "date": "2026-12-17",
+      "journal": "Frontiers in medicine",
+      "category": "Haemorrhage",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.3389/fmed.2026.2039949"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.7759/cureus.120560",
+      "doi": "10.7759/cureus.120560",
+      "pmid": "43265006",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Association of Antenatal Vitamin D Levels With Maternal, Obstetric, and Neonatal Outcomes: A Retrospective Observational Study.",
+      "date": "2026-12-01",
+      "journal": "Cureus",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.7759/cureus.120560"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.2147/ijwh.s648286",
+      "doi": "10.2147/ijwh.s648286",
+      "pmid": "43265004",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Assessment of the Current Status, Trends, and Risk Factors of Global Maternal Hemorrhage Among Women of Reproductive Age, 1990-2021.",
+      "date": "2026-12-27",
+      "journal": "International journal of women's health",
+      "category": "Haemorrhage",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.2147/ijwh.s648286"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.ejogrb.2026.115646",
+      "doi": "10.1016/j.ejogrb.2026.115646",
+      "pmid": "43262830",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Association between third-trimester psychopharmacological medication use and postpartum haemorrhage among women with psychiatric vulnerability: a retrospective cohort study.",
+      "date": "2026-12-24",
+      "journal": "European journal of obstetrics, gynecology, and reproductive biology",
+      "category": "Haemorrhage",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.ejogrb.2026.115646"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.5339/qmj.2026.84",
+      "doi": "10.5339/qmj.2026.84",
+      "pmid": "43264423",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Pregnancy and neonatal outcomes among women in the Arabian Gulf exposed to Ramadan during the third trimester: A retrospective cohort study.",
+      "date": "2026-12-24",
+      "journal": "Qatar medical journal",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.5339/qmj.2026.84"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.47391/jpma.31212",
+      "doi": "10.47391/jpma.31212",
+      "pmid": "43263825",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Analgesic efficacy of preoperative paracetamol for post caesarean pain relief: A quasi-experimental study.",
+      "date": "2026-12-01",
+      "journal": "JPMA. The Journal of the Pakistan Medical Association",
+      "category": "Caesarean anaesthesia",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.47391/jpma.31212"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.7759/cureus.120578",
+      "doi": "10.7759/cureus.120578",
+      "pmid": "43265281",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Different Sites of Implantation of Ectopic Pregnancy and Its Management: An Observational Study From a Middle-Income Country Tertiary Referral Centre.",
+      "date": "2026-12-01",
+      "journal": "Cureus",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.7759/cureus.120578"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.lansea.2026.100910",
+      "doi": "10.1016/j.lansea.2026.100910",
+      "pmid": "43265184",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Progress towards the health-related Sustainable Development Goals in the WHO South-East Asia Region, 2000-2030: a population-based modelling study of 16 indicators in ten countries.",
+      "date": "2026-12-21",
+      "journal": "The Lancet regional health. Southeast Asia",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.lansea.2026.100910"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1002/ars2.70193",
+      "doi": "10.1002/ars2.70193",
+      "pmid": "43264655",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "International Practice Variability and Risk-Outcome Discordance Among Surgeons Who Perform Postpartum Hip Arthroscopy.",
+      "date": "2026-12-31",
+      "journal": "Arthroscopy, sports medicine, and rehabilitation",
+      "category": "Postpartum care",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1002/ars2.70193"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1002/uog.70344",
+      "doi": "10.1002/uog.70344",
+      "pmid": "43265369",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Carbetocin vs oxytocin for prevention of postpartum hemorrhage: individual participant data meta-analysis of randomized controlled trials.",
+      "date": "2027-01-01",
+      "journal": "Ultrasound in obstetrics & gynecology : the official journal of the International Society of Ultrasound in Obstetrics and Gynecology",
+      "category": "Haemorrhage",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1002/uog.70344"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1016/j.jevs.2026.106253",
+      "doi": "10.1016/j.jevs.2026.106253",
+      "pmid": "43263419",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "source": "Europe PMC",
+      "title": "Vestibulo-vaginal Varicosities Causing Hemorrhagic Vulvar Discharge in a Non-pregnant Aged Mare: A Case Report.",
+      "date": "2026-12-31",
+      "journal": "Journal of equine veterinary science",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.jevs.2026.106253"
+    },
+    {
+      "collection": "Clinical",
+      "id": "10.1002/pmf2.70484",
+      "doi": "10.1002/pmf2.70484",
+      "pmid": "43265234",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "School performance after induction of labor or expectant management for preterm prelabor rupture of membranes: A 12-year follow-up of the PPROMEXIL trials.",
+      "date": "2026-12-31",
+      "journal": "Pregnancy (Hoboken, N.J.)",
+      "category": "Labour analgesia",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1002/pmf2.70484"
     }
   ],
   "backfill_completed": true
